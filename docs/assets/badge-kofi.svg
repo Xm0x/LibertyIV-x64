@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="24" viewBox="0 0 124 24" role="img" aria-labelledby="title">
+  <title id="title">Support on Ko-fi</title>
+  <rect x=".5" y=".5" width="123" height="23" rx="4" fill="#131B21" stroke="#657986"/>
+  <path d="M62 1v22" stroke="#657986"/>
+  <g font-family="system-ui, sans-serif" font-size="12" text-anchor="middle">
+    <text x="31" y="16" fill="#CEDAE1">Support</text>
+    <text x="93" y="16" fill="#FFCA75" font-weight="600">Ko-fi</text>
+  </g>
+</svg>

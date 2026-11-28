@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 288" role="img" aria-labelledby="title desc">
+  <title id="title">LibertyIV x64 status</title>
+  <desc id="desc">Start-up and main menu: Working. Opening mission: Working. Game memory above 4 GB: Working. Rest of the story: Not tested. Online play and Social Club sign-in: Not tested.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: #1f2328; }
+    .name { font-size: 22px; font-weight: 600; }
+    .label { font-size: 15px; font-weight: 700; text-anchor: middle; }
+    .rule { stroke: #d0d7de; }
+    .done rect { fill: #dafbe1; } .done text { fill: #116329; } .done .icon { stroke: #116329; fill: none; }
+    .busy rect { fill: #fff1c2; } .busy text { fill: #7a4d00; } .busy .icon { stroke: #7a4d00; } .busy .half { fill: #7a4d00; }
+    .idle rect { fill: #eaeef2; } .idle text { fill: #57606a; } .idle .icon { stroke: #57606a; fill: none; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3; }
+      .rule { stroke: #3d444d; }
+      .done rect { fill: #12391f; } .done text { fill: #7ee2a8; } .done .icon { stroke: #7ee2a8; }
+      .busy rect { fill: #3f2e0c; } .busy text { fill: #f2c56b; } .busy .icon { stroke: #f2c56b; } .busy .half { fill: #f2c56b; }
+      .idle rect { fill: #272e35; } .idle text { fill: #aab4bd; } .idle .icon { stroke: #aab4bd; }
+    }
+  </style>
+  <defs>
+    <!-- Status pills, right edge at x = 0 of the <use>: icon, then label. -->
+    <g id="working" class="done">
+      <rect x="-140" y="14" width="140" height="28" rx="14"/>
+      <path class="icon" d="M-130 28l4 4 8-8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="label" x="-60" y="33">Working</text>
+    </g>
+    <g id="progress" class="busy">
+      <rect x="-140" y="14" width="140" height="28" rx="14"/>
+      <circle class="icon" cx="-124" cy="28" r="6" fill="none" stroke-width="2"/>
+      <path class="half" d="M-124 22a6 6 0 0 1 0 12z"/>
+      <text class="label" x="-60" y="33">In progress</text>
+    </g>
+    <g id="untested" class="idle">
+      <rect x="-140" y="14" width="140" height="28" rx="14"/>
+      <circle class="icon" cx="-124" cy="28" r="6" stroke-width="2" stroke-dasharray="3 2.3"/>
+      <text class="label" x="-60" y="33">Not tested</text>
+    </g>
+  </defs>
+  <path class="rule" d="M20 56H700M20 112H700M20 168H700M20 224H700" fill="none"/>
+
+  <g transform="translate(20 0)">
+    <text class="name" y="36">Start-up and main menu</text>
+    <use href="#working" x="680"/>
+  </g>
+  <g transform="translate(20 56)">
+    <text class="name" y="36">Opening mission</text>
+    <use href="#working" x="680"/>
+  </g>
+  <g transform="translate(20 112)">
+    <text class="name" y="36">Game memory above 4 GB</text>
+    <use href="#working" x="680"/>
+  </g>
+  <g transform="translate(20 168)">
+    <text class="name" y="36">Rest of the story</text>
+    <use href="#untested" x="680"/>
+  </g>
+  <g transform="translate(20 224)">
+    <text class="name" y="36">Online play and Social Club sign-in</text>
+    <use href="#untested" x="680"/>
+  </g>
+</svg>
